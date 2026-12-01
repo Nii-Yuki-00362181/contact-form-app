@@ -33,7 +33,7 @@ Bladeテンプレートとセッション認証（Laravel Fortify）による Tr
 ### 1. リポジトリをクローン
 
 ```bash
-git clone <このリポジトリのURL>
+git clone https://github.com/Nii-Yuki-00362181/contact-form-app.git
 cd contact-form-app
 ```
 
